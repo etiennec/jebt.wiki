@@ -1,7 +1,7 @@
 # Welcome to the sbet wiki!
 
-- Sbet QuickStart
+- [QuickStart](https://github.com/etiennec/sbet/wiki/Sbet-Quickstart)
 
-- Sbet syntax
+- [Sbet template syntax](https://github.com/etiennec/sbet/wiki/Sbet-template-Syntax)
 
-- Sbet features & limitations
+- [Features & limitations](https://github.com/etiennec/sbet/wiki/Sbet-features-&-limitations)
